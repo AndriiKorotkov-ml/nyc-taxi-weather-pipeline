@@ -146,7 +146,7 @@ models:
       - name: vendor_name
         data_tests:
           - not_null
-  - name: gold_weather_code
+  - name: gold_dim_weather_code
     config:
       schema: gold
     columns:
